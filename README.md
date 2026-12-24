@@ -1,2 +1,1 @@
-# THG-Business-Health
-The Halal Guys Power BI Business Health Dashboard
+Power BI Business Health Dashboard
